@@ -1,1 +1,1 @@
-# eduplatform-db
+EduPlatform is a project for a database course. It uses PostgreSQL to store courses, lessons, instructors, students, enrollments, lesson progress, reviews, subscriptions, and certificates. можно так без курс ворк ??
